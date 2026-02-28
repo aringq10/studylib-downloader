@@ -1,0 +1,7 @@
+{
+  "name": "studylibfetch",
+  "version": "1.0.0",
+  "bin": {
+    "studylibfetch": "./main.js"
+  }
+}
